@@ -20,7 +20,7 @@
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
             require-prior-idle-ms = <125>;
-            hold-trigger-key-positions = <6 7 8 9 10 18 19 20 21 22 30 31 32 33 34>;
+            hold-trigger-key-positions = <6 7 8 9 10 18 19 20 21 22 30 31 32 33 34 12 40>;
         };
 
         HMRright: HMRright {
@@ -58,10 +58,10 @@
 
             display-name = "Base";
             bindings = <
-&kp CAPSLOCK  &kp Q                    &kp W                &kp E                &kp R                  &kp T        &kp Y    &kp U                    &kp I                  &kp O                  &kp P                              &kp RIGHT_BRACKET
-&kp TAB       &HMRLeft LEFT_CONTROL A  &HMRLeft LEFT_GUI S  &HMRLeft LEFT_ALT D  &HMRLeft LEFT_SHIFT F  &kp G        &kp H    &HMRright RIGHT_SHIFT J  &HMRright RIGHT_ALT K  &HMRright RIGHT_GUI L  &HMRright RIGHT_CONTROL SEMICOLON  &kp SQT
-&kp CAPSLOCK  &kp Z                    &kp X                &kp C                &kp V                  &kp B        &kp N    &kp M                    &kp COMMA              &kp DOT                &kp FSLH                           &mt EXCLAMATION QUESTION
-                                                            &kp ESCAPE           &lt 1 DELETE           &kp SPACE    &kp RET  &lt 2 BACKSPACE          &kp RIGHT_GUI
+&kp ESCAPE    &kp Q                    &kp W                &kp E                &kp R                  &kp T                   &kp Y    &kp U                    &kp I                  &kp O                  &kp P                              &kp RIGHT_BRACKET
+&kp TAB       &HMRLeft LEFT_CONTROL A  &HMRLeft LEFT_GUI S  &HMRLeft LEFT_ALT D  &HMRLeft LEFT_SHIFT F  &kp G                   &kp H    &HMRright RIGHT_SHIFT J  &HMRright RIGHT_ALT K  &HMRright RIGHT_GUI L  &HMRright RIGHT_CONTROL SEMICOLON  &kp SQT
+&kp CAPSLOCK  &kp Z                    &kp X                &kp C                &kp V                  &kp B                   &kp N    &kp M                    &kp COMMA              &kp DOT                &kp FSLH                           &mt EXCLAMATION QUESTION
+                                                            &kp LEFT_ALT         &lt 1 DELETE           &mt LEFT_SHIFT SPACE    &kp RET  &lt 2 BACKSPACE          &kp RIGHT_GUI
             >;
         };
 
