@@ -5,7 +5,6 @@
  */
 
 #include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 
 / {
@@ -49,7 +48,7 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        Base {
             // -----------------------------------------------------------------------------------------
             // |  TAB |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  | BKSP |
             // | CTRL |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  |  '   |
@@ -58,14 +57,14 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB    &kp Q                    &kp W                &kp E                &kp R                  &kp T        &kp Y    &kp U                    &kp I                  &kp O                  &kp P                              &kp RIGHT_BRACKET
-&kp LCTRL  &HMRLeft LEFT_CONTROL A  &HMRLeft LEFT_GUI S  &HMRLeft LEFT_ALT D  &HMRLeft LEFT_SHIFT F  &kp G        &kp H    &HMRright RIGHT_SHIFT J  &HMRright RIGHT_ALT K  &HMRright RIGHT_GUI L  &HMRright RIGHT_CONTROL SEMICOLON  &kp SQT
-&kp LSHFT  &kp Z                    &kp X                &kp C                &kp V                  &kp B        &kp N    &kp M                    &kp COMMA              &kp DOT                &kp FSLH                           &kp ESC
-                                                         &kp LGUI             &lt 1 DELETE           &kp SPACE    &kp RET  &lt 2 BACKSPACE          &kp RALT
+&kp ESCAPE    &kp Q                    &kp W                &kp E                &kp R                  &kp T        &kp Y    &kp U                    &kp I                  &kp O                  &kp P                              &kp RIGHT_BRACKET
+&kp TAB       &HMRLeft LEFT_CONTROL A  &HMRLeft LEFT_GUI S  &HMRLeft LEFT_ALT D  &HMRLeft LEFT_SHIFT F  &kp G        &kp H    &HMRright RIGHT_SHIFT J  &HMRright RIGHT_ALT K  &HMRright RIGHT_GUI L  &HMRright RIGHT_CONTROL SEMICOLON  &kp SQT
+&kp CAPSLOCK  &kp Z                    &kp X                &kp C                &kp V                  &kp B        &kp N    &kp M                    &kp COMMA              &kp DOT                &kp FSLH                           &mt EXCLAMATION QUESTION
+                                                            &kp LGUI             &lt 1 DELETE           &kp SPACE    &kp RET  &lt 2 BACKSPACE          &kp RALT
             >;
         };
 
-        lower_layer {
+        Numpad {
             // -----------------------------------------------------------------------------------------
             // |  TAB |  1  |  2  |  3  |  4  |  5  |   |  6  |  7  |  8  |  9  |  0  | BKSP |
             // | BTCLR| BT1 | BT2 | BT3 | BT4 | BT5 |   | LFT | DWN |  UP | RGT |     |      |
@@ -74,14 +73,14 @@
 
             display-name = "Lower";
             bindings = <
-&kp TAB     &kp N1        &kp N2        &kp N3        &kp N4        &kp N5          &kp N6    &kp N7    &kp N8    &kp N9     &kp N0  &kp BSPC
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT  &trans  &trans
-&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans    &trans    &trans    &trans     &trans  &trans
-                                        &kp LGUI      &trans        &kp SPACE       &kp RET   &trans    &kp RALT
+&trans  &trans            &trans        &trans        &trans          &trans       &trans         &mt RS(N7) N7                 &mt RS(N8) N8              &mt RS(N9) N9              &trans  &trans
+&trans  &kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &trans       &trans         &mt RS(NUMBER_4) NUMBER_4     &mt RS(N5) N5              &mt RS(NUMBER_6) NUMBER_6  &trans  &trans
+&trans  &trans            &trans        &trans        &trans          &trans       &mt RS(N0) N0  &mt RS(EXCLAMATION) NUMBER_1  &mt RS(NUMBER_2) NUMBER_2  &mt RS(NUMBER_3) NUMBER_3  &trans  &trans
+                                        &trans        &trans          &kp SPACE    &kp RET        &trans                        &trans
             >;
         };
 
-        raise_layer {
+        Navigation {
             // -----------------------------------------------------------------------------------------
             // |  TAB |  !  |  @  |  #  |  $  |  %  |   |  ^  |  &  |  *  |  (  |  )  | BKSP |
             // | CTRL |     |     |     |     |     |   |  -  |  =  |  [  |  ]  |  \  |  `   |
